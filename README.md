@@ -1,0 +1,2 @@
+# gitLafazd.id
+syiar quram
